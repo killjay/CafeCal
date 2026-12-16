@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Effective date: April 18, 2026**
+**Effective date: December 16, 2026**
 
 ## Introduction
 
@@ -59,7 +59,18 @@ If you use voice-to-text to describe a meal, audio is processed using Apple's Sp
 
 ### Usage Data
 
-We use **Firebase Analytics** to collect anonymous usage events — such as logins, signups, meal logging, exercise logging, and deletions. This helps us understand how the app is used and where we can make improvements. This data is not tied to your nutritional or health information.
+We use **Firebase Analytics** to collect usage events, such as logins, signups, meal logging, exercise logging, and deletions. This helps us understand how the app is used and where we can make improvements. This data does not include your nutritional or health information.
+
+### Ad Measurement Data
+
+We advertise Café Cal on Meta's services (Facebook and Instagram). To learn which ads work, the app includes Meta's software development kit, which sends Meta:
+
+- **App activity:** that the app was installed or opened, that an account was created, that onboarding was finished, that a first meal was logged, and that a free trial or subscription started. Meta learns only that these things happened.
+- **Subscription price and currency**, when a paid subscription starts.
+- **Device information:** an anonymous ID created by Meta's software, your IP address, and basic details such as device model, system version, app version, language, and time zone.
+- **Your device's advertising ID.** On iPhone, only if you tap "Allow" when iOS asks whether Café Cal may track you. On Android, unless you have deleted your advertising ID in your device settings.
+
+**We never send Meta your health or nutrition information.** That includes what you eat, your photos, calories, weight, goals, diet, allergies, exercise, and anything from Apple Health or Health Connect. We also do not send Meta your name or email address.
 
 ## How We Use Your Information
 
@@ -68,7 +79,8 @@ We use the information we collect to:
 - **Provide core features** — Log your meals, track nutrition and exercise, record weight history, and calculate daily/weekly analytics and streaks.
 - **Analyze meals with AI** — When you submit a photo or text description, it is sent to our servers (Firebase Cloud Functions) and processed using the Gemini API to estimate nutritional content. Photos are transmitted solely for analysis and are not stored long-term.
 - **Sync with Apple HealthKit** — With your permission, we read and write health data (steps, active calories, distance, heart rate, and flights climbed) to keep your fitness picture complete. This data is never sold or used for advertising.
-- **Improve the app** — Firebase Analytics helps us understand how features are used so we can make Café Cal better. We do not build advertising profiles from this data.
+- **Improve the app:** Firebase Analytics helps us understand how features are used so we can make Café Cal better. We do not use this data for advertising.
+- **Measure our advertising:** We use ad measurement data to see which ads lead to installs, sign-ups, and subscriptions, and to show our ads to people more likely to find Café Cal useful. We do not show third-party ads in the app.
 - **Manage your account** — Authenticate your identity, maintain your preferences, and handle subscription billing.
 - **Send notifications** — Deliver reminders, streak updates, and important account or subscription alerts you have opted into.
 
@@ -82,7 +94,7 @@ We process your data only as needed to deliver and improve the features describe
 
 **Authentication.** We use Firebase Auth along with Google Sign-In and Apple Sign-In to manage your account. We only receive basic profile information (name, email) from these providers.
 
-**We do not sell your data.** Period. Your personal information and meal data are never sold to third parties.
+**We do not sell your data.** Your personal information and meal data are never sold to third parties. We do share the ad measurement data described above with Meta. Some privacy laws, including California's, may treat this as "sharing" for advertising. You can turn it off at any time (see Your Rights & Choices).
 
 **Third-party services we rely on:**
 
@@ -91,6 +103,8 @@ We process your data only as needed to deliver and improve the features describe
 - **Google Sign-In / Apple Sign-In** — account authentication
 - **Google Gemini API** — AI-powered meal analysis (server-side only)
 - **Firebase App Check** — verifies that requests come from the genuine Café Cal app
+- **RevenueCat:** manages subscriptions. It receives your purchase history, your Café Cal account ID, and device identifiers. When a free trial becomes a paid subscription, RevenueCat reports that to Meta on our behalf so we can measure our ads.
+- **Meta (Facebook SDK):** ad measurement, as described under Ad Measurement Data. Meta handles this data under its own privacy policy: https://www.facebook.com/privacy/policy
 
 These services have their own privacy policies and may process data as described in their respective terms. We share only the minimum information each service needs to function.
 
@@ -102,7 +116,8 @@ You have control over your data in Café Cal. Here is what you can do:
 
 - **Delete your account:** You can delete your account and all associated data at any time from Settings within the app.
 - **HealthKit permissions:** You can grant or revoke HealthKit access anytime through iOS Settings > Privacy & Security > Health.
-- **Analytics:** You can opt out of analytics collection in the app's Settings.
+- **Ad measurement:** In the app, go to Settings > About and turn off "Ad Measurement". The app then stops sending events to Meta and removes the identifiers RevenueCat uses to report to Meta. This does not delete data already sent.
+- **Tracking permission:** You can change whether Café Cal may use your advertising ID in iOS Settings > Privacy & Security > Tracking. On Android, you can delete or reset your advertising ID in your device's privacy settings.
 - **Notifications:** You can manage notification preferences in the app or through iOS Settings.
 - **Device permissions:** You can manage app permissions (Camera, Photos, Notifications) anytime in iOS Settings > Café Cal.
 - **Sign-in access:** You can revoke Google or Apple sign-in access through your Google Account or Apple ID settings at any time.
